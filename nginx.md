@@ -7,3 +7,5 @@
 * https://github.com/google/ngx_brotli
 * https://github.com/cloudflare/ngx_brotli_module
 
+## ngx_http_image_filter_module
+http://nginx.org/en/docs/http/ngx_http_image_filter_module.html
