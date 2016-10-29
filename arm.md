@@ -1,0 +1,1 @@
+http://raspberrypi.stackexchange.com/questions/41803/how-to-install-seafile-client
